@@ -11,11 +11,6 @@ The `index.html` file is a single webpage with the following features:
 *   **Styling:** The heading text is styled with a white border, rounded corners, a subtle text shadow, and a semi-transparent dark background to make it stand out.
 *   **Responsive:** It is designed to look good on different screen sizes, from mobile devices to desktops.
 
-## How to Run `index.html`
-
-To see the webpage, simply open the `index.html` file in any web browser (like Chrome, Firefox, or Safari).
-
-You can typically do this by double-clicking the file in your file explorer.
 
 ## How to Clone the Repository
 
